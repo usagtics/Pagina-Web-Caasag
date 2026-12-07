@@ -53,7 +53,7 @@ export function HeroNosotros() {
           className="relative h-full w-full"
         >
           <Image
-            src="/conocenos4.png"
+            src="/nosotros.png"
             alt="Conócenos CAASAG"
             fill
             className="object-cover object-center"

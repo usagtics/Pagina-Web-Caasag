@@ -321,22 +321,34 @@ export const eventos: Evento[] = [
     slug: "quinta-asamblea",
     fecha: "27 Noviembre, 2026",
     categoria: "Eventos",
-    titulo: "Quinta Asamblea Ordinaria",
+    titulo: "Quinta Asamblea Ordinaria CAASAG 2026",
     descripcion:
-      "CAASAG llevará a cabo su Quinta Asamblea en su Casa Corporativa, en León, Guanajuato, reuniendo a sus integrantes en un espacio de diálogo, colaboración y fortalecimiento institucional.",
+      "La educación se fortalece cuando las instituciones unen voluntades. Celebramos nuestra Quinta Reunión y Asamblea Oficial en León, Guanajuato, un encuentro que reafirma nuestro compromiso con la excelencia educativa y la transformación de la educación.",
     ubicacion: "Corporativo CAASAG, León, Guanajuato",
-    imagen: "/asamblea5/5asamblea.jpg",
+    imagen: "/asamblea5/quinta-asamblea7.jpg",
     contenido: {
       subtitulo:
-        "Un encuentro para fortalecer los lazos institucionales, compartir objetivos y continuar impulsando la colaboración académica.",
+        "Un espacio de colaboración, fortalecimiento institucional y vinculación académica.",
       parrafos: [
-        "El próximo 27 de noviembre de 2026, el Colegiado y Alianzas Académicas San Andrés de Guanajuato (CAASAG) celebrará su Quinta Asamblea en su Corporativo, ubicado en la ciudad de León, Guanajuato.",
-        "Esta reunión representa una oportunidad para generar un espacio de encuentro entre los integrantes de CAASAG, compartir avances, dialogar sobre temas de interés institucional y dar continuidad a las acciones que fortalecen el trabajo colaborativo.",
-        "A través de esta Quinta Asamblea, CAASAG reafirma su compromiso con la integración, la participación y el fortalecimiento de alianzas que contribuyan al desarrollo académico e institucional.",
+        "En la hermosa ciudad de León, Guanajuato, celebramos nuestra Quinta Reunión y Asamblea Oficial 2026, un encuentro que reafirma el compromiso del Colegiado de Alianzas Académicas de San Andrés de Guanajuato (CAASAG) con la excelencia educativa, la colaboración interinstitucional y la transformación de la educación en México y Latinoamérica.",
+        "Durante esta importante jornada se desarrollaron ponencias, acuerdos estratégicos, proyectos de vinculación y líneas de trabajo rumbo a 2027. Asimismo, celebramos el talento y la trayectoria de instituciones y personalidades distinguidas por su contribución al ámbito académico.",
+        "El pasado mes de noviembre vivimos una jornada llena de diálogo, alianzas y grandes proyectos que fortalecen el crecimiento de nuestra comunidad educativa. En CAASAG creemos que el futuro de la educación se construye hoy, mediante la unión, la innovación y el compromiso de quienes hacen de la formación académica una verdadera misión.",
+        "Agradecemos profundamente a todas las instituciones, representantes e invitados que nos acompañaron. Su presencia, participación y compromiso hicieron de esta asamblea un espacio de colaboración. Gracias por confiar en CAASAG y por seguir formando parte de esta gran comunidad educativa. ¡Juntos seguimos construyendo alianzas y transformando la educación!",
       ],
     },
-    galeria: [],
-    videos: ["/video1-caasag.mp4", "/video2-caasag.mp4", "/video3-caasag.mp4"],
+    galeria: [
+      "/asamblea5/quinta-asamblea1.jpg",
+      "/asamblea5/quinta-asamblea2.jpg",
+      "/asamblea5/quinta-asamblea3.jpg",
+      "/asamblea5/quinta-asamblea4.jpg",
+      "/asamblea5/quinta-asamblea5.jpg",
+      "/asamblea5/quinta-asamblea6.jpg",
+      "/asamblea5/quinta-asamblea7.jpg",
+    ],
+    videos: [
+      "/asamblea5/quinta-asamblea.mp4",
+      "/asamblea5/quinta-asamblea2.mp4",
+    ],
   },
 
   {

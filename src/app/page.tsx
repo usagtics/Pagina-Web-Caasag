@@ -5,6 +5,7 @@ import {
   MisionVision,
   Nosotros,
   Pilares,
+  DestacadoAsamblea,
   Noticias,
   CINTA,
   Testimonios,
@@ -20,6 +21,7 @@ export default function HomePage() {
         <Nosotros />
       </div>
       <Pilares />
+      <DestacadoAsamblea />
       <Promociones />
       <Noticias />
       <CINTA />

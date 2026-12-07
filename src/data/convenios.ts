@@ -54,6 +54,15 @@ export const conveniosData: Convenio[] = [
     destacado: true,
   },
   {
+    id: "google-education",
+    institucion: "Google for Education",
+    logoUrl: "/convenios/logo-google.png",
+    tipo: "Tecnología Educativa",
+    descripcion:
+      "Alianza estratégica para impulsar la transformación digital en las aulas, brindando acceso a herramientas de colaboración, plataformas de aprendizaje y certificaciones que fortalecen las competencias digitales de docentes y estudiantes.",
+    destacado: true,
+  },
+  {
     id: "bosch",
     institucion: "Bosch Service",
     logoUrl: "/convenios/Bosch_Car_Service_Logo.png",

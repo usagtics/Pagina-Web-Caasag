@@ -13,29 +13,16 @@ export interface Promocion {
 
 export const promocionesDestacadas: Promocion[] = [
   {
-    id: "quinta-asamblea",
-    etiqueta: "Asamblea Oficial CAASAG 2026",
-    titulo: "Quinta Asamblea y Premio Nacional a la Excelencia Académica",
+    id: "asamblea-2027",
+    etiqueta: "Próximo Evento",
+    titulo: "6ta Reunión y Asamblea Oficial 2027",
     descripcion:
-      "Reconocimiento nacional a las instituciones educativas que transforman la educación. Premiación durante la Cena del Segundo Aniversario de CAASAG.",
-    imagen: "/asamblea5/5asamblea.jpg",
-    alt: "Quinta Asamblea Oficial CAASAG 2026",
-    meta: "27 de noviembre de 2026 · León, Gto.",
-    textoBoton: "Conocer bases",
-    href: "/convocatorias",
+      "Estamos preparando un encuentro histórico para nuestra comunidad educativa. Muy pronto compartiremos todos los detalles.",
+    imagen: "/caasag1.png",
+    alt: "Próxima Asamblea CAASAG 2027",
+    meta: "Fecha por confirmar",
+    textoBoton: "Próximamente",
+    href: "#",
     oscuro: true,
-  },
-  {
-    id: "honoris-causa",
-    etiqueta: "Colegio Oficial Internacional de Doctores",
-    titulo: "Colegiatura Oficial: Doctorado Honoris Causa",
-    descripcion:
-      "Únase a una comunidad internacional de excelencia académica con proyección, difusión y alianzas institucionales.",
-    imagen: "/honoris.jpg",
-    alt: "Colegiatura Oficial Doctorado Honoris Causa",
-    meta: "Incluye toga, birrete, diploma y medalla",
-    textoBoton: "Más información",
-    href: "/convocatorias",
-    oscuro: false,
   },
 ];

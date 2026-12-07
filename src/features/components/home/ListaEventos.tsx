@@ -41,24 +41,31 @@ export function ListaEventos() {
                 } flex`}
               >
                 <article
-                  className={`group relative flex w-full flex-col justify-end overflow-hidden rounded-[2rem] bg-neutral-900 shadow-2xl transition-all duration-500 hover:-translate-y-2 h-[450px] sm:h-[550px]`}
+                  className="group relative flex w-full flex-col justify-end overflow-hidden rounded-[2rem] bg-neutral-900 shadow-2xl transition-shadow duration-500 hover:shadow-institucional-500/20 h-[450px] sm:h-[550px]"
+                  style={{ transform: "translateZ(30px)" }}
                 >
                   <Image
                     src={evento.imagen}
                     alt={evento.titulo}
                     fill
-                    className="object-cover object-center transition-transform duration-1000 group-hover:scale-105"
+                    className="object-cover object-center transition-transform duration-1000 group-hover:scale-110"
                   />
 
                   <div className="absolute inset-0 bg-gradient-to-t from-azul-950 via-azul-950/60 to-transparent opacity-90 transition-opacity duration-500" />
 
-                  <div className="absolute top-5 left-5 z-10 sm:top-6 sm:left-6">
+                  <div
+                    className="absolute top-5 left-5 z-10 sm:top-6 sm:left-6"
+                    style={{ transform: "translateZ(50px)" }}
+                  >
                     <span className="rounded-full bg-institucional-500 px-3 py-1.5 text-[9px] font-bold uppercase tracking-widest text-white shadow-lg sm:px-4 sm:text-[10px]">
                       {evento.categoria}
                     </span>
                   </div>
 
-                  <div className="relative z-10 m-3 rounded-2xl bg-azul-950/50 p-5 backdrop-blur-md border border-white/10 sm:m-5 sm:rounded-3xl sm:p-6">
+                  <div
+                    className="relative z-10 m-3 rounded-2xl bg-azul-950/50 p-5 backdrop-blur-md border border-white/10 sm:m-5 sm:rounded-3xl sm:p-6"
+                    style={{ transform: "translateZ(40px)" }}
+                  >
                     <time className="mb-2 block text-[10px] font-bold uppercase tracking-widest text-institucional-400 sm:text-xs">
                       {evento.fecha}
                     </time>
